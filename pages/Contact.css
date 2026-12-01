@@ -1,12 +1,25 @@
 
-.all{
-    /* background-color:blue; */
+.container{
+    width:90%;
+    max-width: 1440px;
+    margin: auto;
+   
+}
+
+/* .all{
+    background-color:blue;
     overflow:hidden;
-    width: 700px;
-    height:600px;
+    width: 1440px;
+    height: 600px;
     margin: auto;
     padding: 20px;
-}
+} */
+ .all{
+    /* background-color:blue; */
+    overflow:hidden;
+    width: 100%;
+    height:800px;
+ }
 .header{
     /* background-color: greenyellow; */
     width:100%;
@@ -29,30 +42,31 @@
 }
 .header .name{
     color:black;
-    justify-content:center;
+    justify-content:right;
     display:flex;
-    gap:60px;
+    gap:130px;
     height:100px;
     align-items:center;
+    font-size:25px;
 
 }
 .footer{
     /* background-color:aliceblue; */
     width:20%;
     display:flex;
-    margin-top:-70px;
+    margin-top:-95px;
     margin-left:10px;
 }
 .j{
     color:black;
-    font-size:30px;
+    font-size:55px;
 }
 .y{
     color:fuchsia;
-    font-size:30px;
+    font-size:55px;
 }
 .m{
-    font-size:30px;
+    font-size:55px;
 }
 .home:hover,.About:hover,.Contact:hover,.Portfolio:hover{
     color:fuchsia;
@@ -76,19 +90,19 @@
 }
 .g{
     color:black;
-    font-size:18px;
+    font-size:22px;
     text-align:center;
     padding-top:100px;
 }
 .C{
     color:black;
-    font-size:30px;
+    font-size:34px;
     text-align:center;
     margin-top:10px;
 }
 .B{
     color:black;
-    font-size:18px;
+    font-size:22px;
     text-align:center;
     margin-top:-10px;
 }
@@ -107,12 +121,13 @@
     margin-bottom:15px;
     width:85%;
     margin:auto;
+    font-size:18px;
     
 }
     
 
 .label{
-    font-size:14px;
+    font-size:17px;
     margin-bottom:5px;
 }
 input[type="text"],
@@ -123,7 +138,7 @@ textarea{
     border:1px solid #d76eac;
     border-radius:4px;
     padding:8px;
-    font-size:10px;
+    font-size:14px;
     outline:none;
     color:black;
    
@@ -133,7 +148,7 @@ input[type="email"],
 input[type="tel"],
 select{
     height:10px;
-    font-size:14px;
+    font-size:17px;
     
     
 }
@@ -146,7 +161,7 @@ textarea{
     resize:none;
     height:100px;
     font-family:Arial, sans-serif;
-    font-size:14px;
+    font-size:17px;
 }
 .checkbox{
     display:flex;
@@ -159,14 +174,14 @@ textarea{
     
 }
 .checkbox input{
-    width:15px;
-    height:15px;
+    width:17px;
+    height:17px;
     margin:0;
     margin-top:20px;
     
 }
 .checkbox label{
-    font-size:14px;
+    font-size:18px;
     margin:0;
     margin-top:20px;
 
@@ -177,11 +192,11 @@ textarea{
     
 }
 .submit-button{
-    font-size: 15px;
+    font-size: 20px;
     border:2px solid fuchsia;
     border-radius: 15px;
-    width: 100px;  
-    height: 30px;
+    width: 130px;  
+    height: 35px;
     background-color: fuchsia;
     
 }
